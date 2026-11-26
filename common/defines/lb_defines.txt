@@ -1,0 +1,8 @@
+NCombat = {
+		COMBAT_BASE_DAYS_UNTIL_EMERGENCY_FTL 	= 120.0	# how many days a fleet should be in combat until they can emergency ftl
+	}
+	
+NGameplay = {
+		STATION_SELF_REPAIR_TIMER_DAYS			= 60	# Number of days after taking damage before a station will start self-repairing
+		STARBASE_SELF_REPAIR_TIMER_DAYS			= 120	# Number of days after taking damage before a starbase will start self-repairing
+}
